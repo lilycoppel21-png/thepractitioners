@@ -132,18 +132,18 @@ export const issues: Issue[] = [
   },
   {
     section: "Follow the money",
-    date: "2026-11-19",
-    title: "Anthropic's IPO could route billions toward charity — eventually",
+    date: "2026-12-03",
+    title: "OpenAI Foundation launches fellowship to bring AI talent into nonprofits",
     excerpt:
-      "TechCrunch reports that Anthropic's record IPO filing includes a pledge to dedicate 5% of shares to a new Anthropic Public Benefit Fund, with the company's co-founders separately committing to give away 80% of their own equity. Estimates suggest the combined pledges could eventually route over $100 billion toward philanthropy, but most of it is locked up by standard vesting rules, and skeptics quoted in the coverage question how much will actually reach nonprofits, and who will decide.",
-    href: "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
+      "Devex reports that the OpenAI Foundation's new Frontier for All initiative will fund two-year, paid fellowships placing engineers inside about 30 host nonprofits worldwide, backed by a $100 million commitment. Applications opened in early December, and host organisations, not OpenAI, choose which AI tools and models their fellows use.",
+    href: "https://www.devex.com/news/openai-foundation-launches-fellowship-to-bring-tech-talent-into-nonprofits-114004",
   },
   {
-    section: "Policy watch",
-    date: "2026-11-25",
-    title: "Should tech companies help foot the bill for AI safety?",
+    section: "The other side",
+    date: "2026-12-03",
+    title: "Philanthropy leaders weigh AI's promise against its limits",
     excerpt:
-      "Devex reports from the Bridgetown Special Summit on AI Safety in Barbados, where Prime Minister Mia Mottley pressed for a levy on AI company profits to fund safety and capacity-building in lower-income countries. The summit renewed UN Secretary-General António Guterres's call for a $3 billion global fund to help developing nations govern and safely deploy AI, a proposal still well short of being fully financed.",
-    href: "https://www.devex.com/news/should-tech-companies-help-foot-the-bill-for-ai-safety-113961",
+      "At an Axios Live event in New York, Ike Anand of ALSAC (St. Jude Children's Research Hospital's fundraising arm) and Geetha Murali of Room to Read said AI is opening new avenues for nonprofit work, from drug discovery to program delivery, but argued it is no substitute for the sustained funding still needed to close systemic gaps in health care and education.",
+    href: "https://www.axios.com/2026/12/03/axios-live-philanthropy-leaders-examine-ais-promises-and-constraints",
   },
 ];
