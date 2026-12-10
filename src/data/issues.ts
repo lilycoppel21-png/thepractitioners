@@ -131,19 +131,35 @@ export const issues: Issue[] = [
     ],
   },
   {
-    section: "Follow the money",
-    date: "2026-11-19",
-    title: "Anthropic's IPO could route billions toward charity — eventually",
+    section: "Worth reading",
+    date: "2026-12-09",
+    title: "AI wealth is scrambling the development sector's job market",
     excerpt:
-      "TechCrunch reports that Anthropic's record IPO filing includes a pledge to dedicate 5% of shares to a new Anthropic Public Benefit Fund, with the company's co-founders separately committing to give away 80% of their own equity. Estimates suggest the combined pledges could eventually route over $100 billion toward philanthropy, but most of it is locked up by standard vesting rules, and skeptics quoted in the coverage question how much will actually reach nonprofits, and who will decide.",
-    href: "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
+      "Devex reports that a wave of AI-funded philanthropy, including new fellowship programs tied to the OpenAI Foundation, is intensifying competition for skilled talent across global development organisations. The piece echoes a Stanford Social Innovation Review analysis warning that funders now have more promising programs to back than trained staff to run them, with salary competition squeezing grantees' budgets.",
+    href: "https://devex.com/news/how-ai-philanthropy-is-reshaping-the-global-development-talent-market-114032",
   },
   {
-    section: "Policy watch",
-    date: "2026-11-25",
-    title: "Should tech companies help foot the bill for AI safety?",
+    section: "Field report",
+    date: "2026-12-07",
+    title: "Can AI cut through disaster response's data overload?",
     excerpt:
-      "Devex reports from the Bridgetown Special Summit on AI Safety in Barbados, where Prime Minister Mia Mottley pressed for a levy on AI company profits to fund safety and capacity-building in lower-income countries. The summit renewed UN Secretary-General António Guterres's call for a $3 billion global fund to help developing nations govern and safely deploy AI, a proposal still well short of being fully financed.",
-    href: "https://www.devex.com/news/should-tech-companies-help-foot-the-bill-for-ai-safety-113961",
+      "The Chronicle of Philanthropy reports that the Markle Foundation has committed about $8 million a year to its AI for Disaster + Emergencies initiative, while United Way Worldwide and local affiliates pilot their own AI tools for crisis response. Patricia McIlreavy of the Center for Disaster Philanthropy notes that philanthropic funding for disaster relief has risen only marginally even as costly disasters become more frequent.",
+    href: "https://www.philanthropy.com/news/ai-can-help-disaster-relief-philanthropy-can-help-it-be-more-useful/",
+  },
+  {
+    section: "The other side",
+    date: "2026-12-03",
+    title: "What philanthropy leaders actually want from AI",
+    excerpt:
+      "At a Bank of America-sponsored Axios Live event, ALSAC chief executive Ike Anand and Room to Read chief executive Geetha Murali discussed where AI is genuinely helping their organisations and where it isn't. Murali cautioned that AI used only as a learning tool risks weakening children's critical-thinking skills, a reminder that efficiency gains and mission impact don't always point the same way.",
+    href: "https://www.axios.com/2026/12/03/axios-live-philanthropy-leaders-examine-ais-promises-and-constraints",
+  },
+  {
+    section: "Follow the money",
+    date: "2026-12-02",
+    title: "OpenAI's nonprofit arm is now America's richest charity — on paper",
+    excerpt:
+      "Bloomberg Government reports that a newly obtained tax filing values the OpenAI Foundation's year-end holdings at about $167 billion, making it the largest charity in the US by assets, while the foundation's 2025 grants to nonprofits rose more than fivefold to roughly $40.8 million. Nearly all of that valuation is illiquid equity in OpenAI's business rather than cash available to give away.",
+    href: "https://news.bgov.com/california-brief/openais-167-billion-foundation-boosts-donations-fivefold",
   },
 ];
