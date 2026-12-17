@@ -131,19 +131,35 @@ export const issues: Issue[] = [
     ],
   },
   {
-    section: "Follow the money",
-    date: "2026-11-19",
-    title: "Anthropic's IPO could route billions toward charity — eventually",
+    section: "The other side",
+    date: "2026-12-11",
+    title: "Aid and rights groups press the UN's food agency to drop Palantir",
     excerpt:
-      "TechCrunch reports that Anthropic's record IPO filing includes a pledge to dedicate 5% of shares to a new Anthropic Public Benefit Fund, with the company's co-founders separately committing to give away 80% of their own equity. Estimates suggest the combined pledges could eventually route over $100 billion toward philanthropy, but most of it is locked up by standard vesting rules, and skeptics quoted in the coverage question how much will actually reach nonprofits, and who will decide.",
-    href: "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
+      "Devex reports that more than 100 humanitarian and digital-rights organizations have renewed a campaign urging the World Food Programme to end its data-sharing partnership with Palantir Technologies, arguing the arrangement threatens humanitarian neutrality and the privacy of the people the agency is meant to serve. WFP says the platform has delivered real savings, but the pressure is mounting on its newly arrived leadership.",
+    href: "https://www.devex.com/news/wfp-under-renewed-pressure-over-palantir-contract-114074",
   },
   {
     section: "Policy watch",
-    date: "2026-11-25",
-    title: "Should tech companies help foot the bill for AI safety?",
+    date: "2026-12-09",
+    title: "Charities warned AI use could erode public trust without governance",
     excerpt:
-      "Devex reports from the Bridgetown Special Summit on AI Safety in Barbados, where Prime Minister Mia Mottley pressed for a levy on AI company profits to fund safety and capacity-building in lower-income countries. The summit renewed UN Secretary-General António Guterres's call for a $3 billion global fund to help developing nations govern and safely deploy AI, a proposal still well short of being fully financed.",
-    href: "https://www.devex.com/news/should-tech-companies-help-foot-the-bill-for-ai-safety-113961",
+      "Civil Society reports that a London event on charities and AI heard warnings that fast-growing use of the technology in fundraising and donor communications risks eroding public trust if it isn't matched by clear governance, citing survey data showing nearly half of UK respondents find AI-drafted fundraising emails unacceptable.",
+    href: "https://www.civilsociety.co.uk/news/ai-use-could-erode-trust-in-charities-without-strong-governance-event-hears.html",
+  },
+  {
+    section: "Follow the money",
+    date: "2026-12-07",
+    title: "AI could help disaster relief — if philanthropy catches up",
+    excerpt:
+      "The Chronicle of Philanthropy reports that costly disasters have grown more frequent while the share of philanthropy devoted to responding has stayed roughly flat. The Markle Foundation, United Way Worldwide and several of its affiliates are piloting AI tools meant to speed and improve disaster response, with advocates stressing that a human role must stay central to decisions made in a crisis.",
+    href: "https://www.philanthropy.com/news/ai-can-help-disaster-relief-philanthropy-can-help-it-be-more-useful/",
+  },
+  {
+    section: "What's working",
+    date: "2026-12-03",
+    title: "Nonprofit leaders weigh AI's promise against its limits",
+    excerpt:
+      "At an Axios Live event in New York, the CEOs of ALSAC (St. Jude Children's Research Hospital's fundraising arm) and Room to Read told Axios that AI is opening up new possibilities for their organizations' work in health and education, but that funding gaps for the underlying systemic problems remain a harder barrier than any technology can close on its own.",
+    href: "https://www.axios.com/2026/12/03/axios-live-philanthropy-leaders-examine-ais-promises-and-constraints",
   },
 ];
