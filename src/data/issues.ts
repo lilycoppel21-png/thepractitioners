@@ -131,19 +131,35 @@ export const issues: Issue[] = [
     ],
   },
   {
-    section: "Follow the money",
-    date: "2026-11-19",
-    title: "Anthropic's IPO could route billions toward charity — eventually",
+    section: "The other side",
+    date: "2026-12-15",
+    title: "Anthropic's pledge raises a bigger question: who defines the public good?",
     excerpt:
-      "TechCrunch reports that Anthropic's record IPO filing includes a pledge to dedicate 5% of shares to a new Anthropic Public Benefit Fund, with the company's co-founders separately committing to give away 80% of their own equity. Estimates suggest the combined pledges could eventually route over $100 billion toward philanthropy, but most of it is locked up by standard vesting rules, and skeptics quoted in the coverage question how much will actually reach nonprofits, and who will decide.",
-    href: "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
+      "In a Tech Policy Press op-ed, Rolando Kandel and Marie L'Hostis argue that the instinct to welcome an AI company's pledge to dedicate billions to the public good should be tempered by scrutiny of who actually controls and directs that money. They note official development assistance fell by more than 23% in 2025, raising the stakes for how, and by whom, any AI-linked philanthropic wealth gets allocated.",
+    href: "https://techpolicy.press/anthropics-pledge-raises-a-bigger-question-who-defines-the-public-good",
+  },
+  {
+    section: "Follow the money",
+    date: "2026-12-11",
+    title: "What will it take to unlock billions in AI philanthropy?",
+    excerpt:
+      "Devex reports on efforts by advisers at Coefficient Giving, Founders Pledge, and Ultra Philanthropy to plan for the tens of billions of dollars in new funding that Anthropic's record IPO could eventually generate, after the company's co-founders pledged to give away at least 80% of their equity. The piece examines the practical and structural barriers, from vesting schedules to decision-making, between the pledge and money actually reaching nonprofits.",
+    href: "https://www.devex.com/news/what-will-it-take-to-unlock-billions-in-ai-philanthropy-114081",
+  },
+  {
+    section: "Worth reading",
+    date: "2026-12-07",
+    title: "AI can help disaster relief, but philanthropy has to help it get there",
+    excerpt:
+      "The Chronicle of Philanthropy reports that disasters have grown more frequent and costly while the share of philanthropic giving devoted to disaster response has stayed roughly flat, according to the Center for Disaster Philanthropy. The piece argues that targeted funding, not just enthusiasm, will determine whether AI tools for disaster relief actually reach affected communities.",
+    href: "https://www.philanthropy.com/news/ai-can-help-disaster-relief-philanthropy-can-help-it-be-more-useful/",
   },
   {
     section: "Policy watch",
-    date: "2026-11-25",
-    title: "Should tech companies help foot the bill for AI safety?",
+    date: "2026-12-10",
+    title: "AI's development dividend isn't automatic, but national plans can unlock it",
     excerpt:
-      "Devex reports from the Bridgetown Special Summit on AI Safety in Barbados, where Prime Minister Mia Mottley pressed for a levy on AI company profits to fund safety and capacity-building in lower-income countries. The summit renewed UN Secretary-General António Guterres's call for a $3 billion global fund to help developing nations govern and safely deploy AI, a proposal still well short of being fully financed.",
-    href: "https://www.devex.com/news/should-tech-companies-help-foot-the-bill-for-ai-safety-113961",
+      "A Carnegie Endowment paper finds that foreign aid to low- and middle-income countries is contracting sharply, with the United States accounting for roughly three-quarters of the decline, and argues that capturing any development benefit from AI will require deliberate, government-led national transformation plans rather than assuming the gains arrive on their own. It also warns that without policy adjustments, AI-driven job displacement could add to the political and migration pressures facing the countries least equipped to manage them.",
+    href: "https://carnegieendowment.org/research/2026/12/artificial-intelligence-ai-development-dividend-national-transformation-plan",
   },
 ];
