@@ -132,18 +132,34 @@ export const issues: Issue[] = [
   },
   {
     section: "Follow the money",
-    date: "2026-11-19",
-    title: "Anthropic's IPO could route billions toward charity — eventually",
+    date: "2026-12-02",
+    title: "OpenAI's charitable foundation reports $167 billion in assets, becoming America's largest",
     excerpt:
-      "TechCrunch reports that Anthropic's record IPO filing includes a pledge to dedicate 5% of shares to a new Anthropic Public Benefit Fund, with the company's co-founders separately committing to give away 80% of their own equity. Estimates suggest the combined pledges could eventually route over $100 billion toward philanthropy, but most of it is locked up by standard vesting rules, and skeptics quoted in the coverage question how much will actually reach nonprofits, and who will decide.",
-    href: "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
+      "A year-end tax filing values the OpenAI Foundation's stake in the company at roughly $167 billion, making it the largest U.S. charity by reported assets, ahead of the Gates Foundation. The sum is mostly a paper valuation rather than spendable cash: the foundation distributed about $41 million in grants over the same period, a reminder of how far such pledges still are from reaching nonprofits.",
+    href: "https://news.bloombergtax.com/california-brief/openais-167-billion-foundation-boosts-donations-fivefold",
+  },
+  {
+    section: "Capacity building",
+    date: "2026-12-03",
+    title: "OpenAI Foundation launches $100 million fellowship to embed engineers at nonprofits",
+    excerpt:
+      "Devex reports on the two-year, paid Frontier for All fellowship, which will place AI engineers inside 30 host nonprofits in its first cohort, with the hosts themselves making hiring decisions. It is one of several recent moves by AI companies to offer nonprofits technical staff and expertise rather than cash grants alone.",
+    href: "https://www.devex.com/news/openai-foundation-launches-fellowship-to-bring-tech-talent-into-nonprofits-114004",
+  },
+  {
+    section: "Field report",
+    date: "2026-12-07",
+    title: "Can philanthropy make AI more useful for disaster relief?",
+    excerpt:
+      "The Chronicle of Philanthropy reports that the Markle Foundation has committed about $8 million a year to its AI for Disaster + Emergencies Initiative, and that United Way Worldwide affiliates are piloting similar tools. Funding for AI-driven disaster response still lags far behind the growing scale of need, and bias introduced into response models remains an open risk.",
+    href: "https://www.philanthropy.com/news/ai-can-help-disaster-relief-philanthropy-can-help-it-be-more-useful/",
   },
   {
     section: "Policy watch",
-    date: "2026-11-25",
-    title: "Should tech companies help foot the bill for AI safety?",
+    date: "2026-12-01",
+    title: "A national-plan approach to making AI pay off for developing economies",
     excerpt:
-      "Devex reports from the Bridgetown Special Summit on AI Safety in Barbados, where Prime Minister Mia Mottley pressed for a levy on AI company profits to fund safety and capacity-building in lower-income countries. The summit renewed UN Secretary-General António Guterres's call for a $3 billion global fund to help developing nations govern and safely deploy AI, a proposal still well short of being fully financed.",
-    href: "https://www.devex.com/news/should-tech-companies-help-foot-the-bill-for-ai-safety-113961",
+      "A Carnegie Endowment analysis argues that low- and middle-income countries risk collecting scattered, short-lived AI pilots unless governments build funded, sequenced national transformation plans tied to specific development goals. It warns that without such planning, AI-driven job displacement could add to political and migration pressures rather than ease them.",
+    href: "https://carnegieendowment.org/research/2026/12/artificial-intelligence-ai-development-dividend-national-transformation-plan",
   },
 ];
