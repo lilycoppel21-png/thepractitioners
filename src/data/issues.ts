@@ -131,19 +131,19 @@ export const issues: Issue[] = [
     ],
   },
   {
-    section: "Follow the money",
-    date: "2026-11-19",
-    title: "Anthropic's IPO could route billions toward charity — eventually",
+    section: "Policy watch",
+    date: "2026-12-14",
+    title: "AI's Development Dividend Isn't Automatic, but National Transformation Plans Can Unlock It",
     excerpt:
-      "TechCrunch reports that Anthropic's record IPO filing includes a pledge to dedicate 5% of shares to a new Anthropic Public Benefit Fund, with the company's co-founders separately committing to give away 80% of their own equity. Estimates suggest the combined pledges could eventually route over $100 billion toward philanthropy, but most of it is locked up by standard vesting rules, and skeptics quoted in the coverage question how much will actually reach nonprofits, and who will decide.",
-    href: "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
+      "The Carnegie Endowment's David McNair and Rachel George argue that the gains AI could bring to lower-income countries will not arrive on their own as aid budgets shrink. They propose that governments pair national AI transformation plans with regional hubs linking them to technical talent and capital, so the benefits reach frontline services rather than stopping at national strategy documents.",
+    href: "https://carnegieendowment.org/research/2026/12/artificial-intelligence-ai-development-dividend-national-transformation-plan",
   },
   {
-    section: "Policy watch",
-    date: "2026-11-25",
-    title: "Should tech companies help foot the bill for AI safety?",
+    section: "Follow the money",
+    date: "2026-12-16",
+    title: "AI Wealth Is Headed for Philanthropy, but Expect a Trickle, Not a Flood",
     excerpt:
-      "Devex reports from the Bridgetown Special Summit on AI Safety in Barbados, where Prime Minister Mia Mottley pressed for a levy on AI company profits to fund safety and capacity-building in lower-income countries. The summit renewed UN Secretary-General António Guterres's call for a $3 billion global fund to help developing nations govern and safely deploy AI, a proposal still well short of being fully financed.",
-    href: "https://www.devex.com/news/should-tech-companies-help-foot-the-bill-for-ai-safety-113961",
+      "The Chronicle of Philanthropy weighs competing estimates of how much AI-industry wealth will actually reach nonprofits, from a hoped-for windfall in the tens of billions to a far more modest trickle, noting that the OpenAI Foundation alone already accounts for an outsized share of the AI-linked giving that has materialized so far.",
+    href: "https://www.philanthropy.com/news/ai-wealth-is-headed-for-philanthropy-but-expect-a-trickle-not-a-flood/",
   },
 ];
