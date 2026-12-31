@@ -132,18 +132,34 @@ export const issues: Issue[] = [
   },
   {
     section: "Follow the money",
-    date: "2026-11-19",
-    title: "Anthropic's IPO could route billions toward charity — eventually",
+    date: "2026-12-16",
+    title: "AI fortunes are headed for philanthropy — but expect a trickle, not a flood",
     excerpt:
-      "TechCrunch reports that Anthropic's record IPO filing includes a pledge to dedicate 5% of shares to a new Anthropic Public Benefit Fund, with the company's co-founders separately committing to give away 80% of their own equity. Estimates suggest the combined pledges could eventually route over $100 billion toward philanthropy, but most of it is locked up by standard vesting rules, and skeptics quoted in the coverage question how much will actually reach nonprofits, and who will decide.",
-    href: "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
+      "The Chronicle of Philanthropy reports that advisers to newly AI-wealthy donors, including Anthropic's co-founders, who have pledged to give away 80% of their equity, expect the resulting giving to arrive gradually rather than all at once, since much of that wealth remains tied up in shares that cannot yet be sold.",
+    href: "https://www.philanthropy.com/news/ai-wealth-is-headed-for-philanthropy-but-expect-a-trickle-not-a-flood/",
   },
   {
     section: "Policy watch",
-    date: "2026-11-25",
-    title: "Should tech companies help foot the bill for AI safety?",
+    date: "2026-12-16",
+    title: "UN's Internet Governance Forum, held in Nairobi, calls for AI governance that includes the Global South",
     excerpt:
-      "Devex reports from the Bridgetown Special Summit on AI Safety in Barbados, where Prime Minister Mia Mottley pressed for a levy on AI company profits to fund safety and capacity-building in lower-income countries. The summit renewed UN Secretary-General António Guterres's call for a $3 billion global fund to help developing nations govern and safely deploy AI, a proposal still well short of being fully financed.",
-    href: "https://www.devex.com/news/should-tech-companies-help-foot-the-bill-for-ai-safety-113961",
+      "The Daily Nation reports from the UN's Internet Governance Forum in Nairobi, where Secretary-General António Guterres warned that AI is advancing faster than the rules meant to govern it. Delegates called for more inclusive, human-centred governance, noting that billions of people remain offline even as the technology reshapes services that civil society and aid groups depend on.",
+    href: "https://nation.africa/kenya/news/un-internet-governance-forum-calls-for-inclusive-ai-governance-11251516",
+  },
+  {
+    section: "Worth reading",
+    date: "2026-12-16",
+    title: "A new directory catalogues AI tools built for, and with, local communities",
+    excerpt:
+      "The International Institute for Environment and Development has launched Rooted AI, a directory of mostly free and open-source AI applications and accountability frameworks for nature conservation and climate resilience, drawn from a review of 68 tools used by civil society groups, researchers and activists, with an emphasis on tools co-designed with the communities that use them.",
+    href: "https://www.iied.org/ai-for-local-resilience-new-directory-tools-launched",
+  },
+  {
+    section: "The other side",
+    date: "2026-12-10",
+    title: "Civil society groups demand the UN's World Food Programme drop its Palantir contract",
+    excerpt:
+      "Tech Policy Press reports that civil society signatories are calling on the World Food Programme to end its renewed data-management contract with Palantir Technologies and move to public or open-source infrastructure, arguing the arrangement conflicts with humanitarian principles of neutrality. WFP maintains that no personal data of the people it assists is shared with Palantir.",
+    href: "https://techpolicy.press/un-food-agencys-palantir-contract-threatens-humanitarian-principles-and-digital-sovereignty",
   },
 ];
